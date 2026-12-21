@@ -171,6 +171,26 @@ lang: uk
 Цей текст не дуже цікавий.
 ```
 
+For Chinese, Japanese, and Korean, `pandoc/extra` already contains
+the `xecjk` LaTeX package, so only a font needs to be added:
+
+``` Dockerfile
+FROM pandoc/extra
+RUN apk --no-cache add font-noto-cjk
+```
+
+Set `CJKmainfont` and convert with `--pdf-engine=xelatex`:
+
+``` markdown
+---
+title: "日本語の例"
+CJKmainfont: Noto Sans CJK JP
+lang: ja
+---
+
+この文章はあまり面白くありません。
+```
+
 ### Adding files to pandoc's data directory
 
 A common goal of customized images is to make various templates,
