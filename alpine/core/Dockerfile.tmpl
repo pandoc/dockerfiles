@@ -49,7 +49,7 @@ curl --proto '=https' --tlsv1.3 -sSfL -o /tmp/verstat.tar.xz \
     "https://codeberg.org/pandoc/verstat/archive/main.tar.gz"
 tar -xf /tmp/verstat.tar.xz -C /tmp
 mv /tmp/verstat/verstat.lua /usr/local/bin/verstat
-verstat update /tmp/verstat/packages.json
+verstat update
 # Remove dir and archive
 rm -rf /tmp/verstat.tar.xz /tmp/verstat
 # Curl is no longer needed
