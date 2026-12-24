@@ -7,13 +7,13 @@ release:
     version-tags:
       - 'edge'
     base-image:
-      alpine: '3.24'
-      static: '3.24'
+      alpine: '3.25'
+      static: '3.25'
       ubuntu: 'noble'
       debian: 'bookworm'
     addon:
       core:
-        pandoc-crossref: 'v0.3.26b'
+        pandoc-crossref: 'v0.3.27'
       latex:
         texlive: '2026'
       typst:
@@ -201,6 +201,9 @@ addon:
   core:
     hashes:
       pandoc-crossref:
+        v0.3.27:
+          amd64: a986024a9828d6766f0d57509ee49bcf151265dfbadeb0f92143fc987ef7cc66
+          arm64: a7861524346b2a554d2ba267ff404407e387480394533efe6310c6de066b5ef0
         v0.3.26b:
           amd64: 4ba5c4b2e265a72f6f7eff490d7e4f17dbffd0e24be8fad45121b060f91aa8c9
           arm64: 0ab52294a4e06b65cb7a0bd8b3d25c12a7ca778807cc3b696cdaffda20148c78
